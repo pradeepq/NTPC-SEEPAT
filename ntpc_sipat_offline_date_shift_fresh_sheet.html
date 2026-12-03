@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NTPC Sipat ST-1 FGD | Local Area Shift Log</title>
+<style>
+:root{--navy:#102b46;--blue:#176b9b;--pale:#eaf5fa;--line:#cbd7e1;--ink:#1c2b38;--muted:#647789;--bg:#edf2f6}
+*{box-sizing:border-box}
+body{margin:0;padding:18px;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.page{max-width:1450px;margin:auto;background:#fff;border:1px solid #d7e0e7;border-radius:16px;overflow:hidden;box-shadow:0 12px 35px #18344d18}
+.header{display:flex;align-items:center;gap:16px;padding:20px 24px;color:#fff;background:linear-gradient(120deg,#102b46,#176b9b)}
+.logo{width:68px;height:68px;border:2px solid #ffffff9c;border-radius:12px;display:grid;place-content:center;text-align:center;font-weight:900;font-size:20px;line-height:1.05;flex:none}
+.logo small{display:block;font-size:9px;letter-spacing:2px}
+.headtitle{flex:1;text-align:center}.headtitle h1{margin:0;font-size:clamp(14px,2vw,22px);line-height:1.35}.headtitle p{margin:6px 0 0;font-size:13px;letter-spacing:2px;font-weight:700;color:#d4efff}
+.plant{border:1px solid #ffffff9c;border-radius:9px;padding:9px 11px;text-align:center;font-size:12px;line-height:1.45;font-weight:800;white-space:nowrap}
+.meta{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;padding:16px 22px;background:#f7fafc;border-bottom:1px solid var(--line)}
+.field label{display:block;margin:0 0 6px;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:800}
+input,select,textarea{font:inherit;color:var(--ink);width:100%;border:1px solid var(--line);border-radius:7px;background:#fff;padding:8px 9px;min-height:36px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #176b9b18}
+.section{margin:18px 20px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;break-inside:avoid;page-break-inside:avoid}
+.section h2{margin:0;padding:11px 14px;background:var(--pale);border-left:5px solid var(--blue);font-size:13px;letter-spacing:.5px;color:var(--navy)}
+.table-wrap{padding:10px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:720px;table-layout:auto}
+th{background:var(--navy);color:#fff;text-align:center;font-size:11px;padding:9px 7px;border:1px solid #50677c;white-space:normal}
+td{border:1px solid var(--line);padding:6px 7px;font-size:12px;vertical-align:middle}
+tbody tr:nth-child(even){background:#f8fbfd}
+td.param{font-weight:700;min-width:190px}
+td.alarm{font-weight:700;color:#a33b2f;text-align:center;white-space:nowrap}
+td.entry{min-width:85px}
+td.entry input,td.entry select{min-width:65px;min-height:31px;padding:5px 6px;font-size:12px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two-col table{min-width:0}
+.two-col td.param{min-width:150px}
+.note{padding:12px 22px 18px;color:var(--muted);font-size:11px}
+.actions{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap;padding:0 22px 20px}
+button{border:0;border-radius:8px;padding:11px 16px;font-size:13px;font-weight:800;cursor:pointer}
+.primary{background:var(--blue);color:white}.secondary{background:#e8eef3;color:var(--navy)}.danger{background:#fff0ee;color:#a33b2f}
+textarea{min-height:105px;resize:vertical}
+.fire-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px}
+.fire-grid .field{min-width:0}
+.fire-grid .wide{grid-column:1/-1}
+.check-table td.param{min-width:250px}
+@media(max-width:700px){body{padding:8px}.header{padding:14px;gap:9px}.logo{width:52px;height:52px;font-size:15px}.logo small{font-size:7px}.plant{font-size:9px;padding:6px;white-space:normal}.headtitle h1{font-size:12px}.headtitle p{font-size:10px}.meta{grid-template-columns:1fr 1fr;padding:12px}.meta .field:first-child{grid-column:1/-1}.section{margin:13px 9px 0}.section h2{font-size:12px}.table-wrap{padding:7px}.two-col{grid-template-columns:1fr}.actions{padding:0 10px 15px}.note{padding:10px}.fire-grid{grid-template-columns:1fr}.fire-grid .wide{grid-column:auto}}
+@page{size:A4 landscape;margin:7mm}
+@media print{
+html,body{width:100%!important;min-width:0!important;margin:0!important;padding:0!important;background:#fff!important}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:100%!important;max-width:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
+.header{padding:8px 10px!important;gap:8px!important}.logo{width:48px!important;height:48px!important;font-size:15px!important}
+.headtitle h1{font-size:11px!important}.headtitle p{font-size:9px!important;margin-top:3px!important}
+.plant{font-size:9px!important;padding:5px 7px!important}
+.meta{padding:7px 10px!important;gap:8px!important}.field label{font-size:8px!important;margin-bottom:3px!important}
+input,select,textarea{min-height:19px!important;padding:2px 3px!important;font-size:8px!important;border:0!important;box-shadow:none!important;background:transparent!important}
+.section{margin:8px 0 0!important;border-radius:0!important;overflow:visible!important}
+.section h2{font-size:9px!important;padding:6px 8px!important}
+.table-wrap{padding:5px!important;overflow:visible!important}
+table{width:100%!important;min-width:0!important;table-layout:fixed!important;border-collapse:collapse!important}
+th{font-size:7px!important;padding:4px 2px!important;overflow-wrap:anywhere}
+td{font-size:7px!important;padding:3px 2px!important;overflow-wrap:anywhere;word-break:normal}
+td.param{min-width:0!important;font-size:7px!important}
+td.alarm{white-space:normal!important}
+td.entry{min-width:0!important}
+td.entry input,td.entry select{width:100%!important;min-width:0!important;min-height:15px!important;padding:1px!important;font-size:7px!important}
+.two-col{gap:6px!important}.two-col td.param{min-width:0!important}
+.fire-grid{padding:6px!important;gap:6px!important}
+textarea{min-height:45px!important}
+.actions{display:none!important}.note{font-size:7px!important;padding:5px 0!important}
+.section,.two-col,.fire-grid{break-inside:avoid!important;page-break-inside:avoid!important}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="header">
+  <div class="logo">NTPC<small>LIMITED</small></div>
+  <div class="headtitle"><h1>COOLING WATER, PROCESS WATER, MIST ELIMINATOR WASH WATER &amp; COMPRESSED AIR SYSTEM</h1><p>LOCAL AREA SHIFT LOG</p></div>
+  <div class="plant">ST-1 FGD<br>SIPAT<br>(3×660MW)</div>
+</header>
+<section class="meta">
+  <div class="field"><label for="logDate">Date</label><input id="logDate" type="date" data-key="date"></div>
+  <div class="field"><label for="shift">Shift</label><select id="shift" data-key="shift"><option value="">Select shift</option><option>M</option><option>E</option><option>N</option></select></div>
+  <div class="field"><label for="group">Group</label><select id="group" data-key="group"><option value="">Select group</option><option>A</option><option>B</option><option>C</option><option>D</option></select></div>
+</section>
+
+<section class="section">
+<h2>1. AUXILIARY COOLING WATER (ACW) SYSTEM</h2>
+<div class="table-wrap">
+<table><thead><tr><th>PARAMETER</th><th>ALARM</th><th>START</th><th>END</th><th>PARAMETER</th><th>ALARM</th><th>START</th><th>END</th></tr></thead><tbody>
+<tr><td class="param">ACW Hdr Disch. Pr. (ksc)</td><td class="alarm">&lt; 3.14, &gt; 4.12</td><td class="entry"><input data-key="acw_hdr_pr_start"></td><td class="entry"><input data-key="acw_hdr_pr_end"></td><td class="param">ACW Hdr Disch. Temp. (°C)</td><td class="alarm">—</td><td class="entry"><input data-key="acw_hdr_temp_start"></td><td class="entry"><input data-key="acw_hdr_temp_end"></td></tr>
+<tr><td class="param">Recirculation (R/C) valve (VV) (%)</td><td class="alarm">—</td><td class="entry"><input data-key="acw_rc_start"></td><td class="entry"><input data-key="acw_rc_end"></td><td class="param">ACW Inlet (I/L) Flow (m³/hr)</td><td class="alarm">&lt; 420, &gt; 600</td><td class="entry"><input data-key="acw_flow_start"></td><td class="entry"><input data-key="acw_flow_end"></td></tr>
+<tr><td class="param">Self Cleaning Strainer (SCS) in service (1/s)</td><td class="alarm">—</td><td class="entry"><input data-key="scs_service_start"></td><td class="entry"><input data-key="scs_service_end"></td><td class="param">Cooling Tower Basin MOV &amp; MIV (%)</td><td class="alarm">—</td><td class="entry"><input data-key="ct_mov_start"></td><td class="entry"><input data-key="ct_mov_end"></td></tr>
+<tr><td class="param">SCS Differential Pressure (DP) (ksc)</td><td class="alarm">&gt; 0.5</td><td class="entry"><input data-key="scs_dp_start"></td><td class="entry"><input data-key="scs_dp_end"></td><td class="param"> </td><td class="alarm"> </td><td></td><td></td></tr>
+</tbody></table>
+</div></section>
+
+<section class="section">
+<h2>2. ACW PUMP (P/P)</h2><div class="table-wrap"><table>
+<thead><tr><th rowspan="2">PARAMETER</th><th rowspan="2">ALARM</th><th colspan="2">ACW-A</th><th colspan="2">ACW-B</th><th colspan="2">ACW-C</th><th colspan="2">ACW-D</th><th colspan="2">ACW-E</th></tr>
+<tr><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th></tr></thead><tbody>
+<tr><td class="param">ACW P/P I/S or Standby (S/B)</td><td class="alarm">—</td><td class="entry"><input data-key="acw_a_is_s"></td><td class="entry"><input data-key="acw_a_is_e"></td><td class="entry"><input data-key="acw_b_is_s"></td><td class="entry"><input data-key="acw_b_is_e"></td><td class="entry"><input data-key="acw_c_is_s"></td><td class="entry"><input data-key="acw_c_is_e"></td><td class="entry"><input data-key="acw_d_is_s"></td><td class="entry"><input data-key="acw_d_is_e"></td><td class="entry"><input data-key="acw_e_is_s"></td><td class="entry"><input data-key="acw_e_is_e"></td></tr>
+<tr><td class="param">ACW Suc. Pr. (ksc)</td><td class="alarm">&lt;0.48, &gt;0.98</td><td class="entry"><input data-key="acw_a_suc_s"></td><td class="entry"><input data-key="acw_a_suc_e"></td><td class="entry"><input data-key="acw_b_suc_s"></td><td class="entry"><input data-key="acw_b_suc_e"></td><td class="entry"><input data-key="acw_c_suc_s"></td><td class="entry"><input data-key="acw_c_suc_e"></td><td class="entry"><input data-key="acw_d_suc_s"></td><td class="entry"><input data-key="acw_d_suc_e"></td><td class="entry"><input data-key="acw_e_suc_s"></td><td class="entry"><input data-key="acw_e_suc_e"></td></tr>
+<tr><td class="param">ACW Disch. Pr. (ksc)</td><td class="alarm">&lt;3.14, &gt;4.12</td><td class="entry"><input data-key="acw_a_dis_s"></td><td class="entry"><input data-key="acw_a_dis_e"></td><td class="entry"><input data-key="acw_b_dis_s"></td><td class="entry"><input data-key="acw_b_dis_e"></td><td class="entry"><input data-key="acw_c_dis_s"></td><td class="entry"><input data-key="acw_c_dis_e"></td><td class="entry"><input data-key="acw_d_dis_s"></td><td class="entry"><input data-key="acw_d_dis_e"></td><td class="entry"><input data-key="acw_e_dis_s"></td><td class="entry"><input data-key="acw_e_dis_e"></td></tr>
+</tbody></table></div></section>
+
+<section class="section">
+<h2>3. EQUIPMENT COOLING WATER (ECW) SYSTEM</h2><div class="table-wrap"><table><thead><tr><th>PARAMETER</th><th>ALARM</th><th>START</th><th>END</th><th>PARAMETER</th><th>ALARM</th><th>START</th><th>END</th></tr></thead><tbody>
+<tr><td class="param">ECW Tank Level (m)</td><td class="alarm">&lt;1, &gt;1.24</td><td class="entry"><input data-key="ecw_tank_s"></td><td class="entry"><input data-key="ecw_tank_e"></td><td class="param">R/C Control Valve (CV) (%)</td><td class="alarm">—</td><td class="entry"><input data-key="ecw_rc_cv_s"></td><td class="entry"><input data-key="ecw_rc_cv_e"></td></tr>
+<tr><td class="param">ECW Suc. Hdr Pr. (ksc)</td><td class="alarm">&lt;0.49, &gt;0.98</td><td class="entry"><input data-key="ecw_suc_pr_s"></td><td class="entry"><input data-key="ecw_suc_pr_e"></td><td class="param">Long R/C CV (%)</td><td class="alarm">—</td><td class="entry"><input data-key="ecw_long_rc_s"></td><td class="entry"><input data-key="ecw_long_rc_e"></td></tr>
+<tr><td class="param">ECW Suc. Hdr Temp. (°C)</td><td class="alarm">&lt;30, &gt;50</td><td class="entry"><input data-key="ecw_suc_temp_s"></td><td class="entry"><input data-key="ecw_suc_temp_e"></td><td class="param">ECW I/L Flow (m³/hr)</td><td class="alarm">&lt;120, &gt;195</td><td class="entry"><input data-key="ecw_flow_s"></td><td class="entry"><input data-key="ecw_flow_e"></td></tr>
+<tr><td class="param">ECW Disch. Hdr Pr. (ksc)</td><td class="alarm">&lt;6.70, &gt;8.10</td><td class="entry"><input data-key="ecw_dis_pr_s"></td><td class="entry"><input data-key="ecw_dis_pr_e"></td><td class="param">NaOH Tank Level (m)</td><td class="alarm">—</td><td class="entry"><input data-key="naoh_level_s"></td><td class="entry"><input data-key="naoh_level_e"></td></tr>
+<tr><td class="param">ECW Disch. Hdr Temp. (°C)</td><td class="alarm">&lt;30, &gt;50</td><td class="entry"><input data-key="ecw_dis_temp_s"></td><td class="entry"><input data-key="ecw_dis_temp_e"></td><td class="param">NaOH Agitator I/S (Y/N)</td><td class="alarm">—</td><td class="entry"><input data-key="naoh_agitator_s"></td><td class="entry"><input data-key="naoh_agitator_e"></td></tr>
+</tbody></table></div></section>
+
+<section class="section">
+<h2>4. ECW PUMP (P/P)</h2><div class="table-wrap"><table><thead><tr><th rowspan="2">PARAMETER</th><th rowspan="2">ALARM</th><th colspan="2">ECW-A</th><th colspan="2">ECW-B</th><th colspan="2">ECW-C</th><th colspan="2">ECW-D</th></tr><tr><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th></tr></thead><tbody>
+<tr><td class="param">ECW P/P I/S or S/B</td><td class="alarm">—</td><td class="entry"><input data-key="ecw_a_is_s"></td><td class="entry"><input data-key="ecw_a_is_e"></td><td class="entry"><input data-key="ecw_b_is_s"></td><td class="entry"><input data-key="ecw_b_is_e"></td><td class="entry"><input data-key="ecw_c_is_s"></td><td class="entry"><input data-key="ecw_c_is_e"></td><td class="entry"><input data-key="ecw_d_is_s"></td><td class="entry"><input data-key="ecw_d_is_e"></td></tr>
+<tr><td class="param">ECW Suc. Pr. (ksc)</td><td class="alarm">&lt;0.48, &gt;0.98</td><td class="entry"><input data-key="ecw_a_suc_s"></td><td class="entry"><input data-key="ecw_a_suc_e"></td><td class="entry"><input data-key="ecw_b_suc_s"></td><td class="entry"><input data-key="ecw_b_suc_e"></td><td class="entry"><input data-key="ecw_c_suc_s"></td><td class="entry"><input data-key="ecw_c_suc_e"></td><td class="entry"><input data-key="ecw_d_suc_s"></td><td class="entry"><input data-key="ecw_d_suc_e"></td></tr>
+<tr><td class="param">ECW Disch. Pr. (ksc)</td><td class="alarm">&lt;6.70, &gt;8.10</td><td class="entry"><input data-key="ecw_a_dis_s"></td><td class="entry"><input data-key="ecw_a_dis_e"></td><td class="entry"><input data-key="ecw_b_dis_s"></td><td class="entry"><input data-key="ecw_b_dis_e"></td><td class="entry"><input data-key="ecw_c_dis_s"></td><td class="entry"><input data-key="ecw_c_dis_e"></td><td class="entry"><input data-key="ecw_d_dis_s"></td><td class="entry"><input data-key="ecw_d_dis_e"></td></tr>
+</tbody></table></div></section>
+
+<section class="section">
+<h2>5. PLATE HEAT EXCHANGER (PHE) SYSTEM</h2><div class="table-wrap"><table><thead><tr><th rowspan="2">PARAMETER</th><th rowspan="2">ALARM</th><th colspan="2">PHE-1</th><th colspan="2">PHE-2</th><th colspan="2">PHE-3</th><th colspan="2">PHE-4</th></tr><tr><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th></tr></thead><tbody>
+<tr><td class="param">PHE I/S</td><td class="alarm">—</td><td class="entry"><input data-key="phe1_is_s"></td><td class="entry"><input data-key="phe1_is_e"></td><td class="entry"><input data-key="phe2_is_s"></td><td class="entry"><input data-key="phe2_is_e"></td><td class="entry"><input data-key="phe3_is_s"></td><td class="entry"><input data-key="phe3_is_e"></td><td class="entry"><input data-key="phe4_is_s"></td><td class="entry"><input data-key="phe4_is_e"></td></tr>
+<tr><td class="param">ACW I/L Temp (°C)</td><td class="alarm">&lt;25, &gt;37</td><td class="entry"><input data-key="phe1_acw_il_s"></td><td class="entry"><input data-key="phe1_acw_il_e"></td><td class="entry"><input data-key="phe2_acw_il_s"></td><td class="entry"><input data-key="phe2_acw_il_e"></td><td class="entry"><input data-key="phe3_acw_il_s"></td><td class="entry"><input data-key="phe3_acw_il_e"></td><td class="entry"><input data-key="phe4_acw_il_s"></td><td class="entry"><input data-key="phe4_acw_il_e"></td></tr>
+<tr><td class="param">ACW Outlet (O/L) Temp (°C)</td><td class="alarm">&lt;27, &gt;40</td><td class="entry"><input data-key="phe1_acw_ol_s"></td><td class="entry"><input data-key="phe1_acw_ol_e"></td><td class="entry"><input data-key="phe2_acw_ol_s"></td><td class="entry"><input data-key="phe2_acw_ol_e"></td><td class="entry"><input data-key="phe3_acw_ol_s"></td><td class="entry"><input data-key="phe3_acw_ol_e"></td><td class="entry"><input data-key="phe4_acw_ol_s"></td><td class="entry"><input data-key="phe4_acw_ol_e"></td></tr>
+<tr><td class="param">ACW DP (ksc)</td><td class="alarm">&gt;0.98</td><td class="entry"><input data-key="phe1_acw_dp_s"></td><td class="entry"><input data-key="phe1_acw_dp_e"></td><td class="entry"><input data-key="phe2_acw_dp_s"></td><td class="entry"><input data-key="phe2_acw_dp_e"></td><td class="entry"><input data-key="phe3_acw_dp_s"></td><td class="entry"><input data-key="phe3_acw_dp_e"></td><td class="entry"><input data-key="phe4_acw_dp_s"></td><td class="entry"><input data-key="phe4_acw_dp_e"></td></tr>
+<tr><td class="param">ECW I/L Temp (°C)</td><td class="alarm">&lt;30, &gt;50</td><td class="entry"><input data-key="phe1_ecw_il_s"></td><td class="entry"><input data-key="phe1_ecw_il_e"></td><td class="entry"><input data-key="phe2_ecw_il_s"></td><td class="entry"><input data-key="phe2_ecw_il_e"></td><td class="entry"><input data-key="phe3_ecw_il_s"></td><td class="entry"><input data-key="phe3_ecw_il_e"></td><td class="entry"><input data-key="phe4_ecw_il_s"></td><td class="entry"><input data-key="phe4_ecw_il_e"></td></tr>
+<tr><td class="param">ECW O/L Temp (°C)</td><td class="alarm">&lt;28, &gt;40</td><td class="entry"><input data-key="phe1_ecw_ol_s"></td><td class="entry"><input data-key="phe1_ecw_ol_e"></td><td class="entry"><input data-key="phe2_ecw_ol_s"></td><td class="entry"><input data-key="phe2_ecw_ol_e"></td><td class="entry"><input data-key="phe3_ecw_ol_s"></td><td class="entry"><input data-key="phe3_ecw_ol_e"></td><td class="entry"><input data-key="phe4_ecw_ol_s"></td><td class="entry"><input data-key="phe4_ecw_ol_e"></td></tr>
+<tr><td class="param">ECW I/L Pr. (ksc)</td><td class="alarm">&lt;6.7, &gt;8.1</td><td class="entry"><input data-key="phe1_ecw_ip_s"></td><td class="entry"><input data-key="phe1_ecw_ip_e"></td><td class="entry"><input data-key="phe2_ecw_ip_s"></td><td class="entry"><input data-key="phe2_ecw_ip_e"></td><td class="entry"><input data-key="phe3_ecw_ip_s"></td><td class="entry"><input data-key="phe3_ecw_ip_e"></td><td class="entry"><input data-key="phe4_ecw_ip_s"></td><td class="entry"><input data-key="phe4_ecw_ip_e"></td></tr>
+<tr><td class="param">ECW O/L Pr. (ksc)</td><td class="alarm">&lt;6.5, &gt;7.8</td><td class="entry"><input data-key="phe1_ecw_op_s"></td><td class="entry"><input data-key="phe1_ecw_op_e"></td><td class="entry"><input data-key="phe2_ecw_op_s"></td><td class="entry"><input data-key="phe2_ecw_op_e"></td><td class="entry"><input data-key="phe3_ecw_op_s"></td><td class="entry"><input data-key="phe3_ecw_op_e"></td><td class="entry"><input data-key="phe4_ecw_op_s"></td><td class="entry"><input data-key="phe4_ecw_op_e"></td></tr>
+<tr><td class="param">ECW DP (ksc)</td><td class="alarm">&gt;0.39</td><td class="entry"><input data-key="phe1_ecw_dp2_s"></td><td class="entry"><input data-key="phe1_ecw_dp2_e"></td><td class="entry"><input data-key="phe2_ecw_dp2_s"></td><td class="entry"><input data-key="phe2_ecw_dp2_e"></td><td class="entry"><input data-key="phe3_ecw_dp2_s"></td><td class="entry"><input data-key="phe3_ecw_dp2_e"></td><td class="entry"><input data-key="phe4_ecw_dp2_s"></td><td class="entry"><input data-key="phe4_ecw_dp2_e"></td></tr>
+</tbody></table></div></section>
+
+<section class="section">
+<h2>6. PROCESS WATER (PW) TANKS</h2><div class="table-wrap"><table><thead><tr><th rowspan="2">PARAMETER</th><th rowspan="2">ALARM</th><th colspan="2">PWT-1</th><th colspan="2">PWT-2</th></tr><tr><th>Start</th><th>End</th><th>Start</th><th>End</th></tr></thead><tbody>
+<tr><td class="param">Tank Level (m)</td><td class="alarm">&lt;2.0, &gt;5.4</td><td class="entry"><input data-key="pwt1_level_s"></td><td class="entry"><input data-key="pwt1_level_e"></td><td class="entry"><input data-key="pwt2_level_s"></td><td class="entry"><input data-key="pwt2_level_e"></td></tr>
+<tr><td class="param">Main Make Up Line MOV (%)</td><td class="alarm">—</td><td class="entry"><input data-key="pwt1_main_mov_s"></td><td class="entry"><input data-key="pwt1_main_mov_e"></td><td class="entry"><input data-key="pwt2_main_mov_s"></td><td class="entry"><input data-key="pwt2_main_mov_e"></td></tr>
+<tr><td class="param">Bypass Make Up Line MOV (%)</td><td class="alarm">—</td><td class="entry"><input data-key="pwt1_bypass_mov_s"></td><td class="entry"><input data-key="pwt1_bypass_mov_e"></td><td class="entry"><input data-key="pwt2_bypass_mov_s"></td><td class="entry"><input data-key="pwt2_bypass_mov_e"></td></tr>
+</tbody></table></div></section>
+
+<section class="section">
+<h2>7. PROCESS WATER (PW) SYSTEM</h2><div class="table-wrap"><table><thead><tr><th rowspan="2">PARAMETER</th><th rowspan="2">ALARM</th><th colspan="2">PW P/P-1</th><th colspan="2">PW P/P-2</th><th colspan="2">PW P/P-3</th><th colspan="2">PW P/P-4</th><th colspan="2">PW P/P-5</th><th colspan="2">PW P/P-6</th></tr><tr><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th></tr></thead><tbody>
+<tr><td class="param">PW P/P I/S</td><td class="alarm">—</td><td class="entry"><input data-key="pw1_is_s"></td><td class="entry"><input data-key="pw1_is_e"></td><td class="entry"><input data-key="pw2_is_s"></td><td class="entry"><input data-key="pw2_is_e"></td><td class="entry"><input data-key="pw3_is_s"></td><td class="entry"><input data-key="pw3_is_e"></td><td class="entry"><input data-key="pw4_is_s"></td><td class="entry"><input data-key="pw4_is_e"></td><td class="entry"><input data-key="pw5_is_s"></td><td class="entry"><input data-key="pw5_is_e"></td><td class="entry"><input data-key="pw6_is_s"></td><td class="entry"><input data-key="pw6_is_e"></td></tr>
+<tr><td class="param">Disch. Pr. (ksc)</td><td class="alarm">&lt;8.40, &gt;9.60</td><td class="entry"><input data-key="pw1_pr_s"></td><td class="entry"><input data-key="pw1_pr_e"></td><td class="entry"><input data-key="pw2_pr_s"></td><td class="entry"><input data-key="pw2_pr_e"></td><td class="entry"><input data-key="pw3_pr_s"></td><td class="entry"><input data-key="pw3_pr_e"></td><td class="entry"><input data-key="pw4_pr_s"></td><td class="entry"><input data-key="pw4_pr_e"></td><td class="entry"><input data-key="pw5_pr_s"></td><td class="entry"><input data-key="pw5_pr_e"></td><td class="entry"><input data-key="pw6_pr_s"></td><td class="entry"><input data-key="pw6_pr_e"></td></tr>
+<tr><td class="param">Brg. Oil Level (%)</td><td class="alarm">—</td><td class="entry"><input data-key="pw1_oil_s"></td><td class="entry"><input data-key="pw1_oil_e"></td><td class="entry"><input data-key="pw2_oil_s"></td><td class="entry"><input data-key="pw2_oil_e"></td><td class="entry"><input data-key="pw3_oil_s"></td><td class="entry"><input data-key="pw3_oil_e"></td><td class="entry"><input data-key="pw4_oil_s"></td><td class="entry"><input data-key="pw4_oil_e"></td><td class="entry"><input data-key="pw5_oil_s"></td><td class="entry"><input data-key="pw5_oil_e"></td><td class="entry"><input data-key="pw6_oil_s"></td><td class="entry"><input data-key="pw6_oil_e"></td></tr>
+<tr><td class="param">R/C CV Open (%)</td><td class="alarm">—</td><td class="entry"><input data-key="pw1_rc_s"></td><td class="entry"><input data-key="pw1_rc_e"></td><td class="entry"><input data-key="pw2_rc_s"></td><td class="entry"><input data-key="pw2_rc_e"></td><td class="entry"><input data-key="pw3_rc_s"></td><td class="entry"><input data-key="pw3_rc_e"></td><td class="entry"><input data-key="pw4_rc_s"></td><td class="entry"><input data-key="pw4_rc_e"></td><td class="entry"><input data-key="pw5_rc_s"></td><td class="entry"><input data-key="pw5_rc_e"></td><td class="entry"><input data-key="pw6_rc_s"></td><td class="entry"><input data-key="pw6_rc_e"></td></tr>
+</tbody></table></div></section>
+
+<section class="section">
+<h2>8. MIST ELIMINATOR WASH (MEW) SYSTEM</h2><div class="table-wrap"><table><thead><tr><th rowspan="2">PARAMETER</th><th rowspan="2">ALARM</th><th colspan="2">MEW P/P-1</th><th colspan="2">MEW P/P-2</th><th colspan="2">MEW P/P-3</th><th colspan="2">MEW P/P-4</th><th colspan="2">MEW P/P-5</th><th colspan="2">MEW P/P-6</th></tr><tr><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th><th>Start</th><th>End</th></tr></thead><tbody>
+<tr><td class="param">MEW P/P I/S</td><td class="alarm">—</td><td class="entry"><input data-key="mew1_is_s"></td><td class="entry"><input data-key="mew1_is_e"></td><td class="entry"><input data-key="mew2_is_s"></td><td class="entry"><input data-key="mew2_is_e"></td><td class="entry"><input data-key="mew3_is_s"></td><td class="entry"><input data-key="mew3_is_e"></td><td class="entry"><input data-key="mew4_is_s"></td><td class="entry"><input data-key="mew4_is_e"></td><td class="entry"><input data-key="mew5_is_s"></td><td class="entry"><input data-key="mew5_is_e"></td><td class="entry"><input data-key="mew6_is_s"></td><td class="entry"><input data-key="mew6_is_e"></td></tr>
+<tr><td class="param">Disch. Pr. (ksc)</td><td class="alarm">&lt;5.0, &gt;6.77</td><td class="entry"><input data-key="mew1_pr_s"></td><td class="entry"><input data-key="mew1_pr_e"></td><td class="entry"><input data-key="mew2_pr_s"></td><td class="entry"><input data-key="mew2_pr_e"></td><td class="entry"><input data-key="mew3_pr_s"></td><td class="entry"><input data-key="mew3_pr_e"></td><td class="entry"><input data-key="mew4_pr_s"></td><td class="entry"><input data-key="mew4_pr_e"></td><td class="entry"><input data-key="mew5_pr_s"></td><td class="entry"><input data-key="mew5_pr_e"></td><td class="entry"><input data-key="mew6_pr_s"></td><td class="entry"><input data-key="mew6_pr_e"></td></tr>
+<tr><td class="param">Brg. Oil Level (%)</td><td class="alarm">—</td><td class="entry"><input data-key="mew1_oil_s"></td><td class="entry"><input data-key="mew1_oil_e"></td><td class="entry"><input data-key="mew2_oil_s"></td><td class="entry"><input data-key="mew2_oil_e"></td><td class="entry"><input data-key="mew3_oil_s"></td><td class="entry"><input data-key="mew3_oil_e"></td><td class="entry"><input data-key="mew4_oil_s"></td><td class="entry"><input data-key="mew4_oil_e"></td><td class="entry"><input data-key="mew5_oil_s"></td><td class="entry"><input data-key="mew5_oil_e"></td><td class="entry"><input data-key="mew6_oil_s"></td><td class="entry"><input data-key="mew6_oil_e"></td></tr>
+<tr><td class="param">R/C CV Open (%)</td><td class="alarm">—</td><td class="entry"><input data-key="mew1_rc_s"></td><td class="entry"><input data-key="mew1_rc_e"></td><td class="entry"><input data-key="mew2_rc_s"></td><td class="entry"><input data-key="mew2_rc_e"></td><td class="entry"><input data-key="mew3_rc_s"></td><td class="entry"><input data-key="mew3_rc_e"></td><td class="entry"><input data-key="mew4_rc_s"></td><td class="entry"><input data-key="mew4_rc_e"></td><td class="entry"><input data-key="mew5_rc_s"></td><td class="entry"><input data-key="mew5_rc_e"></td><td class="entry"><input data-key="mew6_rc_s"></td><td class="entry"><input data-key="mew6_rc_e"></td></tr>
+</tbody></table></div></section>
+
+<section class="section">
+<h2>9. COMPRESSED AIR SYSTEM</h2><div class="table-wrap two-col">
+<table><thead><tr><th>PARAMETER</th><th>ALARM</th><th>START</th><th>END</th></tr></thead><tbody>
+<tr><td class="param">Compressor (Comp.) I/S</td><td class="alarm">—</td><td class="entry"><input data-key="comp_is_s"></td><td class="entry"><input data-key="comp_is_e"></td></tr>
+<tr><td class="param">Comp. Disch. Pr. (ksc)</td><td class="alarm">&lt;4.5, &gt;8.5</td><td class="entry"><input data-key="comp_dis_pr_s"></td><td class="entry"><input data-key="comp_dis_pr_e"></td></tr>
+<tr><td class="param">Comp. St. I O/L Temp (°C)</td><td class="alarm">—</td><td class="entry"><input data-key="comp_st1_temp_s"></td><td class="entry"><input data-key="comp_st1_temp_e"></td></tr>
+<tr><td class="param">Comp. St. II O/L Temp (°C)</td><td class="alarm">—</td><td class="entry"><input data-key="comp_st2_temp_s"></td><td class="entry"><input data-key="comp_st2_temp_e"></td></tr>
+<tr><td class="param">Air Receiver Tank Pr. 1/2 (ksc)</td><td class="alarm">&lt;4.5, &gt;8.5</td><td class="entry"><input data-key="air_receiver_pr_s"></td><td class="entry"><input data-key="air_receiver_pr_e"></td></tr>
+<tr><td class="param">Air Dryer I/S (1/2)</td><td class="alarm">—</td><td class="entry"><input data-key="air_dryer_is_s"></td><td class="entry"><input data-key="air_dryer_is_e"></td></tr>
+</tbody></table>
+<table><thead><tr><th>PARAMETER</th><th>ALARM</th><th>START</th><th>END</th></tr></thead><tbody>
+<tr><td class="param">ECW I/L Pr. (ksc)</td><td class="alarm">—</td><td class="entry"><input data-key="air_ecw_il_pr_s"></td><td class="entry"><input data-key="air_ecw_il_pr_e"></td></tr>
+<tr><td class="param">ECW O/L Pr. (ksc)</td><td class="alarm">—</td><td class="entry"><input data-key="air_ecw_ol_pr_s"></td><td class="entry"><input data-key="air_ecw_ol_pr_e"></td></tr>
+<tr><td class="param">ECW Flow (m³/hr)</td><td class="alarm">—</td><td class="entry"><input data-key="air_ecw_flow_s"></td><td class="entry"><input data-key="air_ecw_flow_e"></td></tr>
+<tr><td class="param">ECW I/L Temp (°C)</td><td class="alarm">—</td><td class="entry"><input data-key="air_ecw_il_temp_s"></td><td class="entry"><input data-key="air_ecw_il_temp_e"></td></tr>
+<tr><td class="param">ECW O/L Temp (°C)</td><td class="alarm">—</td><td class="entry"><input data-key="air_ecw_ol_temp_s"></td><td class="entry"><input data-key="air_ecw_ol_temp_e"></td></tr>
+</tbody></table>
+</div></section>
+
+<section class="section">
+<h2>10. FIRE EXTINGUISHERS</h2>
+<div class="fire-grid">
+<div class="field"><label>Fire Booth (F.B.) Number</label><input data-key="fire_booth_number"></div>
+<div class="field"><label>Fire Extinguisher Type &amp; Nos.</label><input data-key="fire_ext_type_nos"></div>
+<div class="field"><label>Water</label><input data-key="fire_water"></div>
+<div class="field"><label>CO₂</label><input data-key="fire_co2"></div>
+<div class="field"><label>Dry Chemical Powder</label><input data-key="fire_dcp"></div>
+<div class="field"><label>Foam</label><input data-key="fire_foam"></div>
+</div></section>
+
+<section class="section">
+<h2>11. SHIFT ACTIVITIES / OBSERVATIONS</h2>
+<div class="table-wrap"><label class="field"><span style="font-size:10px;font-weight:800;color:#647789">SHIFT ACTIVITIES / OBSERVATIONS</span></label><textarea data-key="shift_observations" placeholder="Enter shift activities and observations here..."></textarea></div>
+</section>
+
+<section class="section">
+<h2>12. LOCAL AREA CHECKS</h2><div class="table-wrap"><table class="check-table"><thead><tr><th>LOCAL AREA CHECKS</th><th>START</th><th>END</th></tr></thead><tbody>
+<tr><td class="param">All Areas Checked (✓/×)</td><td class="entry"><select data-key="check_all_start"><option value=""></option><option>✓</option><option>×</option></select></td><td class="entry"><select data-key="check_all_end"><option value=""></option><option>✓</option><option>×</option></select></td></tr>
+<tr><td class="param">No Loose Material on Site (✓/×)</td><td class="entry"><select data-key="check_loose_start"><option value=""></option><option>✓</option><option>×</option></select></td><td class="entry"><select data-key="check_loose_end"><option value=""></option><option>✓</option><option>×</option></select></td></tr>
+<tr><td class="param">Adequate Lighting (✓/×)</td><td class="entry"><select data-key="check_light_start"><option value=""></option><option>✓</option><option>×</option></select></td><td class="entry"><select data-key="check_light_end"><option value=""></option><option>✓</option><option>×</option></select></td></tr>
+<tr><td class="param">Trenches Clear (✓/×)</td><td class="entry"><select data-key="check_trench_clear_start"><option value=""></option><option>✓</option><option>×</option></select></td><td class="entry"><select data-key="check_trench_clear_end"><option value=""></option><option>✓</option><option>×</option></select></td></tr>
+<tr><td class="param">Trenches Covered (✓/×)</td><td class="entry"><select data-key="check_trench_cover_start"><option value=""></option><option>✓</option><option>×</option></select></td><td class="entry"><select data-key="check_trench_cover_end"><option value=""></option><option>✓</option><option>×</option></select></td></tr>
+<tr><td class="param">Dustbins Empty (✓/×)</td><td class="entry"><select data-key="check_dustbin_start"><option value=""></option><option>✓</option><option>×</option></select></td><td class="entry"><select data-key="check_dustbin_end"><option value=""></option><option>✓</option><option>×</option></select></td></tr>
+</tbody></table></div></section>
+
+<div class="actions" style="align-items:center">
+<select id="recordPicker" aria-label="Saved shift records" style="max-width:260px"><option value="">Select saved date / shift / group</option></select>
+<button class="secondary" type="button" onclick="loadSelectedRecord()">Open Record</button>
+<button class="secondary" type="button" onclick="clearLog()">Clear Current Form</button>
+<button class="secondary" type="button" onclick="window.print()">Print / Save PDF</button>
+<button class="primary" type="button" onclick="saveLog(true)">Save Now</button>
+</div>
+<div class="note"><strong id="saveStatus" role="status">Offline autosave ready.</strong><br>Choose Date, Shift and Group first. Each combination is a separate record. Changing Date, Shift or Group opens that combination: if it is new, all readings and checks start blank; if already saved, its previous data is restored. Every reading autosaves on this mobile. Use the record list to reopen earlier records. Internet is not required. Use Save Now for an immediate save. Keep this file in the same browser/app to reopen the saved entries. For PDF, choose A4 and Landscape. Verify all plant readings and alarm limits against the approved NTPC shift-log sheet before operational use.</div>
+</div>
+<script>
+const RECORDS_KEY='ntpc_sipat_shift_records_v1';
+let activeRecordKey=null;
+let switchingRecord=false;
+function getFields(){return [...document.querySelectorAll('[data-key]')];}
+function setStatus(message,ok=true){
+  const el=document.getElementById('saveStatus');
+  if(el){el.textContent=message;el.style.color=ok?'#16804a':'#b42318';}
+}
+function collectData(){const data={};getFields().forEach(el=>data[el.dataset.key]=el.value);return data;}
+function readRecords(){try{return JSON.parse(localStorage.getItem(RECORDS_KEY)||'{}');}catch(e){return {};}}
+function recordIdentity(data){
+  const date=data.date||document.getElementById('logDate').value;
+  const shift=data.shift||document.getElementById('shift').value;
+  const group=data.group||document.getElementById('group').value;
+  if(!date||!shift||!group)return null;
+  return date+'__'+shift+'__'+group;
+}
+function recordLabel(key){return key.replaceAll('__','  |  ');}
+function refreshRecordPicker(){
+  const picker=document.getElementById('recordPicker');
+  if(!picker)return;
+  const previous=picker.value, records=readRecords();
+  picker.innerHTML='<option value="">Select saved date / shift / group</option>';
+  Object.keys(records).sort().reverse().forEach(key=>{
+    const opt=document.createElement('option');opt.value=key;opt.textContent=recordLabel(key);picker.appendChild(opt);
+  });
+  if(records[previous])picker.value=previous;
+}
+function saveLog(showMessage=false){
+  const data=collectData();
+  const key=recordIdentity(data);
+  if(!key){
+    setStatus('पहले Date, Shift और Group चुनें; फिर डेटा सेव होगा।',false);
+    if(showMessage)alert('Please select Date, Shift and Group before saving.');
+    return false;
+  }
+  try{
+    const records=readRecords();
+    records[key]={data,savedAt:new Date().toLocaleString()};
+    localStorage.setItem(RECORDS_KEY,JSON.stringify(records));
+    activeRecordKey=key;
+    refreshRecordPicker();
+    document.getElementById('recordPicker').value=key;
+    setStatus('Saved offline: '+recordLabel(key)+' | '+records[key].savedAt);
+    if(showMessage)alert('यह शिफ्ट रिकॉर्ड मोबाइल में सेव हो गया है।');
+    return true;
+  }catch(err){
+    setStatus('Save failed: browser storage unavailable. Keep a PDF backup.',false);
+    if(showMessage)alert('Browser storage is unavailable. Please save a PDF backup.');
+    return false;
+  }
+}
+function fillForm(data){
+  switchingRecord=true;
+  getFields().forEach(el=>{el.value=Object.prototype.hasOwnProperty.call(data,el.dataset.key)?data[el.dataset.key]:'';});
+  switchingRecord=false;
+}
+function loadSelectedRecord(){
+  const key=document.getElementById('recordPicker').value;
+  const records=readRecords();
+  if(!key||!records[key]){alert('Please select a saved record first.');return;}
+  fillForm(records[key].data);
+  activeRecordKey=key;
+  setStatus('Opened saved record: '+recordLabel(key)+' | '+records[key].savedAt);
+}
+function loadInitial(){
+  const records=readRecords();
+  const keys=Object.keys(records).sort().reverse();
+  refreshRecordPicker();
+  if(keys.length){
+    const key=keys[0];fillForm(records[key].data);activeRecordKey=key;
+    document.getElementById('recordPicker').value=key;
+    setStatus('Last saved record restored: '+recordLabel(key)+' | '+records[key].savedAt);
+  }else{
+    setStatus('Offline multi-day log ready. Select Date, Shift and Group to begin.');
+  }
+}
+function clearLog(){
+  if(!confirm('Clear the current form only? Previously saved date-wise records will remain safe.'))return;
+  fillForm({});
+  activeRecordKey=null;
+  document.getElementById('recordPicker').value='';
+  setStatus('Current form cleared. Saved records are safe.');
+}
+function clearReadingFieldsKeepMeta(){
+  switchingRecord=true;
+  getFields().forEach(el=>{
+    if(!['date','shift','group'].includes(el.dataset.key)) el.value='';
+  });
+  switchingRecord=false;
+}
+
+function handleMetaChange(){
+  if(switchingRecord)return;
+
+  // The previous record was autosaved as the user entered readings.
+  // A changed Date/Shift/Group must open its own record, never copy
+  // the previous shift's readings into the newly selected combination.
+  const data=collectData();
+  const newKey=recordIdentity(data);
+
+  if(!newKey){
+    activeRecordKey=null;
+    clearReadingFieldsKeepMeta();
+    setStatus('Date, Shift aur Group select karke nayi sheet shuru karein.');
+    return;
+  }
+
+  const records=readRecords();
+
+  if(records[newKey]){
+    fillForm(records[newKey].data);
+    activeRecordKey=newKey;
+    document.getElementById('recordPicker').value=newKey;
+    setStatus('Purana saved record khula: '+recordLabel(newKey)+' | '+records[newKey].savedAt);
+  }else{
+    clearReadingFieldsKeepMeta();
+    activeRecordKey=newKey;
+    document.getElementById('recordPicker').value='';
+    setStatus('Nayi sheet ready: '+recordLabel(newKey)+' | Sabhi readings aur checks blank hain.');
+  }
+}
+document.addEventListener('input',e=>{
+  if(switchingRecord||!e.target.matches('[data-key]'))return;
+  if(['date','shift','group'].includes(e.target.dataset.key))return;
+  saveLog(false);
+});
+document.addEventListener('change',e=>{
+  if(switchingRecord||!e.target.matches('[data-key]'))return;
+  if(['date','shift','group'].includes(e.target.dataset.key)){handleMetaChange();return;}
+  saveLog(false);
+});
+loadInitial();
+</script>
+</body>
+</html>
